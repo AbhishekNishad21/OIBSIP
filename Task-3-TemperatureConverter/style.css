@@ -1,0 +1,223 @@
+
+/* Global Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+/* Navbar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #111c32;
+    border-bottom: 1px solid #26334d;
+}
+
+.navbar h2 {
+    color: #38bdf8;
+}
+
+.navbar span {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+/* Main Container */
+
+.container {
+    width: 90%;
+    max-width: 650px;
+    margin: 55px auto;
+    text-align: center;
+}
+
+/* Heading */
+
+.heading h1 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.heading p {
+    color: #94a3b8;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* Converter Card */
+
+.converter-card {
+    background: #1e293b;
+    padding: 35px;
+    border-radius: 18px;
+    border: 1px solid #334155;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+    text-align: left;
+}
+
+/* Input Fields */
+
+.input-group {
+    margin-bottom: 22px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 10px;
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #475569;
+    border-radius: 9px;
+    background: #0f172a;
+    color: white;
+    font-size: 16px;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: #38bdf8;
+}
+
+/* Buttons */
+
+button {
+    width: 100%;
+    padding: 15px;
+    background: #0ea5e9;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0284c7;
+    transform: translateY(-2px);
+}
+
+/* Error Message */
+
+.error {
+    color: #f87171;
+    font-size: 14px;
+    margin-top: 15px;
+    text-align: center;
+    min-height: 18px;
+}
+
+/* Results */
+
+.results {
+    margin-top: 25px;
+}
+
+.results h3 {
+    margin-bottom: 18px;
+    color: #f8fafc;
+}
+
+.result-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 17px;
+    margin-bottom: 12px;
+    background: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 10px;
+}
+
+.result-box span {
+    color: #94a3b8;
+}
+
+.result-box strong {
+    color: #38bdf8;
+    font-size: 18px;
+}
+
+/* Reset Button */
+
+.reset-btn {
+    margin-top: 15px;
+    background: #334155;
+}
+
+.reset-btn:hover {
+    background: #475569;
+}
+
+/* Information Section */
+
+.info {
+    margin-top: 35px;
+    line-height: 1.8;
+}
+
+.info h3 {
+    margin-bottom: 10px;
+}
+
+.info p {
+    color: #94a3b8;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 22px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .navbar span {
+        font-size: 11px;
+    }
+
+    .heading h1 {
+        font-size: 27px;
+    }
+
+    .converter-card {
+        padding: 22px;
+    }
+
+    .container {
+        margin: 40px auto;
+    }
+
+    .result-box strong {
+        font-size: 16px;
+    }
+}
