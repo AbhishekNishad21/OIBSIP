@@ -1,1 +1,105 @@
 
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tempora - Temperature Converter</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <h2>🌡️ Tempora</h2>
+        <span>Temperature Converter</span>
+    </nav>
+
+    <!-- Main Container -->
+    <main class="container">
+
+        <section class="heading">
+            <h1>Temperature Converter</h1>
+            <p>Convert temperatures between Celsius, Fahrenheit and Kelvin.</p>
+        </section>
+
+        <!-- Converter Card -->
+        <div class="converter-card">
+
+            <div class="input-group">
+                <label for="temperature">Enter Temperature</label>
+
+                <input
+                    type="number"
+                    id="temperature"
+                    placeholder="Enter temperature value"
+                    step="any"
+                >
+            </div>
+
+            <div class="input-group">
+                <label for="unit">Select Input Unit</label>
+
+                <select id="unit">
+                    <option value="C">Celsius (°C)</option>
+                    <option value="F">Fahrenheit (°F)</option>
+                    <option value="K">Kelvin (K)</option>
+                </select>
+            </div>
+
+            <button id="convertBtn">Convert Temperature</button>
+
+            <!-- Error Message -->
+            <p id="errorMessage" class="error"></p>
+
+            <!-- Results -->
+            <div class="results" id="results">
+
+                <h3>Conversion Results</h3>
+
+                <div class="result-box">
+                    <span>Celsius</span>
+                    <strong id="celsius">-- °C</strong>
+                </div>
+
+                <div class="result-box">
+                    <span>Fahrenheit</span>
+                    <strong id="fahrenheit">-- °F</strong>
+                </div>
+
+                <div class="result-box">
+                    <span>Kelvin</span>
+                    <strong id="kelvin">-- K</strong>
+                </div>
+
+            </div>
+
+            <button id="resetBtn" class="reset-btn">Reset</button>
+
+        </div>
+
+        <section class="info">
+            <h3>About Tempora</h3>
+            <p>
+                Tempora is a simple temperature conversion tool
+                that allows you to convert values between Celsius,
+                Fahrenheit and Kelvin instantly.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Tempora | Developed by Abhishek Nishad</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
