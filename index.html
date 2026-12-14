@@ -1,21 +1,163 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My OIBSIP Projects</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OIBSIP | My Projects</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #080d1b, #15112e);
+    color: white;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+}
+
+.tag {
+    color: #a78bfa;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+h1 span {
+    color: #8b5cf6;
+}
+
+.subtitle {
+    color: #b7bfd3;
+    margin-bottom: 45px;
+    line-height: 1.6;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 16px;
+    padding: 30px 20px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #8b5cf6;
+    background: rgba(139,92,246,0.12);
+}
+
+.number {
+    color: #a78bfa;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+h2 {
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #b7bfd3;
+    line-height: 1.6;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(90deg, #6d5dfc, #a855f7);
+    padding: 11px 24px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+
+footer {
+    margin-top: 55px;
+    color: #8992a9;
+    font-size: 13px;
+}
+
+@media(max-width: 600px) {
+    h1 {
+        font-size: 29px;
+    }
+}
+</style>
 </head>
+
 <body>
-    <h1>My OIBSIP Web Development Projects</h1>
 
-    <h2>Task 1 - Nexora</h2>
-    <a href="./Task-1-NEXORA/">View Project</a>
+<div class="container">
 
-    <h2>Task 2 - Personal Portfolio</h2>
-    <a href="./Task-2-Personal-Portfolio/">View Project</a>
+    <div class="tag">OASIS INFOBYTE | OIBSIP</div>
 
-    <h2>Task 3 - Temperature Converter</h2>
-    <a href="./Task-3-TemperatureConverter/">View Project</a>
+    <h1>My Web Development <span>Projects</span></h1>
+
+    <p class="subtitle">
+        Welcome to my project showcase!
+        Explore my three completed web development projects.
+    </p>
+
+    <div class="projects">
+
+        <div class="card">
+            <div class="number">PROJECT 01</div>
+            <h2>Nexora Landing Page</h2>
+            <p>A modern landing page created using HTML and CSS.</p>
+            <a href="./Task-1-NEXORA/" class="btn">View Project</a>
+        </div>
+
+        <div class="card">
+            <div class="number">PROJECT 02</div>
+            <h2>Personal Portfolio</h2>
+            <p>A personal portfolio website showcasing my skills and work.</p>
+            <a href="./Task-2-Personal-Portfolio/" class="btn">View Project</a>
+        </div>
+
+        <div class="card">
+            <div class="number">PROJECT 03</div>
+            <h2>Temperature Converter</h2>
+            <p>A temperature conversion tool built using HTML, CSS and JavaScript.</p>
+            <a href="./Task-3-TemperatureConverter/" class="btn">View Project</a>
+        </div>
+
+    </div>
+
+    <footer>
+        © 2026 | Created by Abhishek | OIBSIP Internship
+    </footer>
+
+</div>
+
 </body>
 </html>
